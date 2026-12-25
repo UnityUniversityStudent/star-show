@@ -1,0 +1,9 @@
+.hm-cover{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:20px;background:#1d1440;overflow:auto}
+.hm-card{width:min(460px,100%);background:#fff5dc;color:#2a1a52;border-radius:26px;padding:26px 24px;text-align:center;font-family:Andika,system-ui,sans-serif;font-size:19px;line-height:1.45}
+.hm-card h2{font-family:"Bagel Fat One",Andika,sans-serif;font-weight:400;font-size:30px;line-height:1.15;margin:0 0 10px}
+.hm-card p{margin:0 0 14px}.hm-card .hm-big{font-size:26px;font-weight:700}
+.hm-card .hm-btn{font:700 20px/1.2 Andika,system-ui,sans-serif;color:#2a1a52;background:#ffd03b;border:0;border-bottom:5px solid #cf9a10;border-radius:18px;padding:14px 22px;min-height:56px;width:100%;margin-top:4px;cursor:pointer}
+.hm-card .hm-go{background:#45e3c4;border-bottom-color:#1ea98f}
+.hm-extra .hm-label{display:block;margin:18px 0 6px;font-weight:700}
+.hm-extra input,.hm-extra .hm-text{width:100%;box-sizing:border-box;font:400 18px/1.4 Andika,system-ui,sans-serif;padding:12px 14px;border-radius:14px;border:2px solid #8a7bb8;background:#fff;color:#2a1a52;margin:0 0 10px}
+html,body{overscroll-behavior:none;-webkit-touch-callout:none}
